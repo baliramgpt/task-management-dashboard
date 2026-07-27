@@ -1,0 +1,43 @@
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--space-lg);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.links {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.link {
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  color: var(--muted);
+  border: 1px solid transparent;
+}
+
+.linkActive {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.main {
+  padding-top: 20px;
+}

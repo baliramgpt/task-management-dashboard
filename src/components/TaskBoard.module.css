@@ -1,0 +1,12 @@
+.header {
+  margin-bottom: var(--space-lg);
+}
+
+.header h1 {
+  font-size: 24px;
+}
+
+.description {
+  color: var(--muted);
+  font-size: 14px;
+}
