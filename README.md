@@ -43,3 +43,18 @@ src/
   utils/        date, validation, storage, taskSelectors
 ```
 
+## Screenshots
+
+**All Tasks** — summary tiles, filter/sort bar, and the task grid.
+
+![All Tasks dashboard](public/all-tasks-dashboard.png)
+
+**Completed Tasks** — the `/tasks/completed` route, with the status filter hidden.
+
+![Completed Tasks view](public/completed-tasks.png)
+
+**Add / edit** — the same `TaskForm` in a modal, empty for new tasks and pre-filled for edits.
+
+![Add task modal](public/add-task-modal.png)
+
+![Edit task modal](public/edit-task-modal.png)
